@@ -4715,5 +4715,15 @@
   "email.cart.proxies": "{{.N}} × proxy {{.Tipo}} · {{.Pais}} · {{.Meses}} mois",
   "email.cart.proxy_renovar": "Renouvellement du proxy {{.Tipo}} · {{.Pais}} · {{.Meses}} mois",
   "store.web.proxy_aviso_tienda": "Chaque compte dans le cloud nécessite votre propre proxy SOCKS5 (un seul suffit pour 5 comptes au maximum) : sans proxy, les comptes ne démarrent pas. Vous pouvez l'acheter ici même, dans le bloc « Proxies », ou utiliser le vôtre.",
-  "landing.faq.a8_tienda": "Pour le <b>cloud</b>, oui : chaque compte nécessite votre propre <b>proxy SOCKS5</b> (un seul suffit pour 5 comptes au maximum ; un proxy résidentiel est recommandé), et sans proxy les comptes ne démarrent pas. Vous pouvez l'acheter dans la boutique, prêt à l'emploi, ou utiliser le vôtre."
+  "landing.faq.a8_tienda": "Pour le <b>cloud</b>, oui : chaque compte nécessite votre propre <b>proxy SOCKS5</b> (un seul suffit pour 5 comptes au maximum ; un proxy résidentiel est recommandé), et sans proxy les comptes ne démarrent pas. Vous pouvez l'acheter dans la boutique, prêt à l'emploi, ou utiliser le vôtre.",
+  "err.licencia.sin_asignar": "Ce compte fonctionne dans le cloud et n'a pas de licence. Attribuez-lui-en une dans Modifier → Licence, ou faites-le fonctionner sur votre PC avec un pack de bureau.",
+  "err.licencia.sin_asignar_pc": "Ce compte est dans le cloud et n'a pas de licence. Choisissez dans Modifier → Licence : attribuez-lui une licence, ou cochez « Exécuter sur mon PC » (sur votre PC, votre pack de bureau le couvre) et démarrez-le depuis l'application de bureau.",
+  "err.licencia.gastada": "La licence de ce compte n'a plus de jours. Attribuez-lui-en une autre dans Modifier → Licence.",
+  "err.licencia.gastada_pc": "La licence de ce compte n'a plus de jours. Attribuez-lui-en une autre dans Modifier → Licence, ou cochez-y « Exécuter sur mon PC » : sur votre PC, votre pack de bureau le couvre.",
+  "ok.escritorio.pasada_al_pc": "Ce compte n'avait pas de licence : il fonctionne maintenant sur votre PC avec votre pack de bureau.",
+  "err.escritorio.pasada_al_pc_sin_app": "Ce compte n'avait pas de licence : il fonctionne maintenant sur votre PC avec votre pack de bureau. Ouvrez l'application de bureau pour le démarrer.",
+  "err.escritorio.app_sin_conectar": "Ce compte fonctionne sur votre PC : ouvrez l'application de bureau pour le démarrer.",
+  "acc.hd.blocker.pack": "une place dans un pack de bureau (renouvelez-le ou achetez-en un dans la boutique)",
+  "layout.licencia_en_pc": "Sur votre PC, aucune licence n'est nécessaire : votre pack de bureau le couvre.",
+  "acc.hd.blocker.license_o_pc": "une licence, ou cochez « Exécuter sur mon PC » (votre pack de bureau le couvre)"
 }

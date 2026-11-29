@@ -4715,5 +4715,15 @@
   "email.cart.proxies": "{{.N}} × {{.Tipo}} proxy · {{.Pais}} · {{.Meses}} ay",
   "email.cart.proxy_renovar": "{{.Tipo}} proxy yenileme · {{.Pais}} · {{.Meses}} ay",
   "store.web.proxy_aviso_tienda": "Buluttaki her hesap kendi SOCKS5 proxy'ni gerektirir (biri en fazla 5 hesaba yeter): proxy olmadan hesaplar başlamaz. Onu hemen burada, «Proxy'ler» bölümünden satın alabilir ya da kendininkini kullanabilirsin.",
-  "landing.faq.a8_tienda": "<b>Bulut</b> için evet: her hesap kendi <b>SOCKS5 proxy'ni</b> gerektirir (biri en fazla 5 hesaba yeter; residential önerilir) ve proxy olmadan hesaplar başlamaz. Onu mağazadan kullanıma hazır satın alabilir ya da kendininkini kullanabilirsin."
+  "landing.faq.a8_tienda": "<b>Bulut</b> için evet: her hesap kendi <b>SOCKS5 proxy'ni</b> gerektirir (biri en fazla 5 hesaba yeter; residential önerilir) ve proxy olmadan hesaplar başlamaz. Onu mağazadan kullanıma hazır satın alabilir ya da kendininkini kullanabilirsin.",
+  "err.licencia.sin_asignar": "Bu hesap bulutta çalışıyor ve lisansı yok. Düzenle → Lisans bölümünden bir lisans ata ya da bir masaüstü paketiyle bilgisayarında çalıştır.",
+  "err.licencia.sin_asignar_pc": "Bu hesap bulutta ve lisansı yok. Düzenle → Lisans bölümünden seç: ona bir lisans ata ya da «Bilgisayarımda çalıştır» seçeneğini işaretle (bilgisayarında onu masaüstü paketin karşılar) ve masaüstü uygulamasından başlat.",
+  "err.licencia.gastada": "Bu hesabın lisansında gün kalmadı. Düzenle → Lisans bölümünden başka bir lisans ata.",
+  "err.licencia.gastada_pc": "Bu hesabın lisansında gün kalmadı. Düzenle → Lisans bölümünden başka bir lisans ata ya da orada «Bilgisayarımda çalıştır» seçeneğini işaretle: bilgisayarında onu masaüstü paketin karşılar.",
+  "ok.escritorio.pasada_al_pc": "Bu hesabın lisansı yoktu: artık masaüstü paketinle bilgisayarında çalışıyor.",
+  "err.escritorio.pasada_al_pc_sin_app": "Bu hesabın lisansı yoktu: artık masaüstü paketinle bilgisayarında çalışıyor. Başlatmak için masaüstü uygulamasını aç.",
+  "err.escritorio.app_sin_conectar": "Bu hesap bilgisayarında çalışıyor: başlatmak için masaüstü uygulamasını aç.",
+  "acc.hd.blocker.pack": "bir masaüstü paketinde yer (paketi yenile ya da mağazadan bir tane al)",
+  "layout.licencia_en_pc": "Bilgisayarında lisans gerekmez: onu masaüstü paketin karşılar.",
+  "acc.hd.blocker.license_o_pc": "bir lisans ya da «Bilgisayarımda çalıştır» seçeneğini işaretle (masaüstü paketin karşılar)"
 }

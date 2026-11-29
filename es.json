@@ -4715,5 +4715,15 @@
   "email.cart.proxies": "{{.N}} × proxy {{.Tipo}} · {{.Pais}} · {{.Meses}} mes(es)",
   "email.cart.proxy_renovar": "Renovación de proxy {{.Tipo}} · {{.Pais}} · {{.Meses}} mes(es)",
   "store.web.proxy_aviso_tienda": "Cada cuenta en la nube necesita un proxy SOCKS5 propio (uno sirve para hasta 5 cuentas): sin proxy, las cuentas no arrancan. Puedes comprarlo aquí mismo, en el bloque «Proxies», o usar el tuyo.",
-  "landing.faq.a8_tienda": "Para la <b>nube</b>, sí: cada cuenta necesita un <b>proxy SOCKS5 propio</b> (uno sirve para hasta 5 cuentas; te conviene residencial), y sin proxy las cuentas no arrancan. Puedes comprarlo en la tienda, listo para usar, o usar el tuyo."
+  "landing.faq.a8_tienda": "Para la <b>nube</b>, sí: cada cuenta necesita un <b>proxy SOCKS5 propio</b> (uno sirve para hasta 5 cuentas; te conviene residencial), y sin proxy las cuentas no arrancan. Puedes comprarlo en la tienda, listo para usar, o usar el tuyo.",
+  "err.licencia.sin_asignar": "Esta cuenta corre en la nube y no tiene licencia. Asígnale una en Editar → Licencia, o córrela en tu PC con un pack de escritorio.",
+  "err.licencia.sin_asignar_pc": "Esta cuenta está en la nube y no tiene licencia. Elige en Editar → Licencia: asígnale una licencia, o marca «Correr en mi PC» (en tu PC la cubre tu pack de escritorio) y arráncala desde la aplicación de escritorio.",
+  "err.licencia.gastada": "La licencia de esta cuenta no tiene días. Asígnale otra en Editar → Licencia.",
+  "err.licencia.gastada_pc": "La licencia de esta cuenta no tiene días. Asígnale otra en Editar → Licencia, o marca allí «Correr en mi PC»: en tu PC la cubre tu pack de escritorio.",
+  "ok.escritorio.pasada_al_pc": "Esta cuenta no tenía licencia: ahora corre en tu PC con tu pack de escritorio.",
+  "err.escritorio.pasada_al_pc_sin_app": "Esta cuenta no tenía licencia: ahora corre en tu PC con tu pack de escritorio. Abre la aplicación de escritorio para arrancarla.",
+  "err.escritorio.app_sin_conectar": "Esta cuenta corre en tu PC: abre la aplicación de escritorio para arrancarla.",
+  "acc.hd.blocker.pack": "sitio en un pack de escritorio (renuévalo o compra uno en la Tienda)",
+  "layout.licencia_en_pc": "En tu PC no hace falta licencia: la cubre tu pack de escritorio.",
+  "acc.hd.blocker.license_o_pc": "licencia, o marca «Correr en mi PC» (la cubre tu pack de escritorio)"
 }

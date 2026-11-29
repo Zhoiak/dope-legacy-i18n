@@ -4715,5 +4715,15 @@
   "email.cart.proxies": "{{.N}} × {{.Tipo}} proxy · {{.Pais}} · {{.Meses}} month(s)",
   "email.cart.proxy_renovar": "{{.Tipo}} proxy renewal · {{.Pais}} · {{.Meses}} month(s)",
   "store.web.proxy_aviso_tienda": "Every cloud account needs your own SOCKS5 proxy (one covers up to 5 accounts): without one, accounts do not start. You can buy it right here, in the «Proxies» block, or use your own.",
-  "landing.faq.a8_tienda": "For the <b>cloud</b>, yes: every account needs your own <b>SOCKS5 proxy</b> (one covers up to 5 accounts; residential recommended), and accounts do not start without one. You can buy it in the store, ready to use, or use your own."
+  "landing.faq.a8_tienda": "For the <b>cloud</b>, yes: every account needs your own <b>SOCKS5 proxy</b> (one covers up to 5 accounts; residential recommended), and accounts do not start without one. You can buy it in the store, ready to use, or use your own.",
+  "err.licencia.sin_asignar": "This account runs in the cloud and has no license. Assign one in Edit → License, or run it on your PC with a desktop pack.",
+  "err.licencia.sin_asignar_pc": "This account is in the cloud and has no license. Choose in Edit → License: assign it a license, or tick «Run on my PC» (on your PC your desktop pack covers it) and start it from the desktop app.",
+  "err.licencia.gastada": "This account's license has no days left. Assign another one in Edit → License.",
+  "err.licencia.gastada_pc": "This account's license has no days left. Assign another one in Edit → License, or tick «Run on my PC» there: on your PC your desktop pack covers it.",
+  "ok.escritorio.pasada_al_pc": "This account had no license: it now runs on your PC with your desktop pack.",
+  "err.escritorio.pasada_al_pc_sin_app": "This account had no license: it now runs on your PC with your desktop pack. Open the desktop app to start it.",
+  "err.escritorio.app_sin_conectar": "This account runs on your PC: open the desktop app to start it.",
+  "acc.hd.blocker.pack": "room in a desktop pack (renew it or buy one in the Store)",
+  "layout.licencia_en_pc": "On your PC no license is needed: your desktop pack covers it.",
+  "acc.hd.blocker.license_o_pc": "a license, or tick «Run on my PC» (your desktop pack covers it)"
 }

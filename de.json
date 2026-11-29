@@ -4715,5 +4715,15 @@
   "email.cart.proxies": "{{.N}} × {{.Tipo}}-Proxy · {{.Pais}} · {{.Meses}} Monat(e)",
   "email.cart.proxy_renovar": "Verlängerung des {{.Tipo}}-Proxys · {{.Pais}} · {{.Meses}} Monat(e)",
   "store.web.proxy_aviso_tienda": "Jedes Konto in der Cloud braucht deinen eigenen SOCKS5-Proxy (einer reicht für bis zu 5 Konten): Ohne Proxy starten die Konten nicht. Du kannst ihn gleich hier im Block «Proxys» kaufen oder deinen eigenen nutzen.",
-  "landing.faq.a8_tienda": "Für die <b>Cloud</b> ja: Jedes Konto braucht deinen eigenen <b>SOCKS5-Proxy</b> (einer reicht für bis zu 5 Konten; empfohlen ist ein residentieller), und ohne Proxy starten die Konten nicht. Du kannst ihn im Shop kaufen, sofort einsatzbereit, oder deinen eigenen nutzen."
+  "landing.faq.a8_tienda": "Für die <b>Cloud</b> ja: Jedes Konto braucht deinen eigenen <b>SOCKS5-Proxy</b> (einer reicht für bis zu 5 Konten; empfohlen ist ein residentieller), und ohne Proxy starten die Konten nicht. Du kannst ihn im Shop kaufen, sofort einsatzbereit, oder deinen eigenen nutzen.",
+  "err.licencia.sin_asignar": "Dieses Konto läuft in der Cloud und hat keine Lizenz. Weise ihm unter Bearbeiten → Lizenz eine zu oder lass es mit einem Desktop-Paket auf deinem PC laufen.",
+  "err.licencia.sin_asignar_pc": "Dieses Konto ist in der Cloud und hat keine Lizenz. Wähle unter Bearbeiten → Lizenz: Weise ihm eine Lizenz zu oder hake «Auf meinem PC ausführen» an (auf deinem PC deckt es dein Desktop-Paket ab) und starte es in der Desktop-App.",
+  "err.licencia.gastada": "Die Lizenz dieses Kontos hat keine Tage mehr. Weise ihm unter Bearbeiten → Lizenz eine andere zu.",
+  "err.licencia.gastada_pc": "Die Lizenz dieses Kontos hat keine Tage mehr. Weise ihm unter Bearbeiten → Lizenz eine andere zu oder hake dort «Auf meinem PC ausführen» an: Auf deinem PC deckt es dein Desktop-Paket ab.",
+  "ok.escritorio.pasada_al_pc": "Dieses Konto hatte keine Lizenz: Es läuft jetzt mit deinem Desktop-Paket auf deinem PC.",
+  "err.escritorio.pasada_al_pc_sin_app": "Dieses Konto hatte keine Lizenz: Es läuft jetzt mit deinem Desktop-Paket auf deinem PC. Öffne die Desktop-App, um es zu starten.",
+  "err.escritorio.app_sin_conectar": "Dieses Konto läuft auf deinem PC: Öffne die Desktop-App, um es zu starten.",
+  "acc.hd.blocker.pack": "Platz in einem Desktop-Paket (verlängere es oder kauf eines im Shop)",
+  "layout.licencia_en_pc": "Auf deinem PC brauchst du keine Lizenz: Dein Desktop-Paket deckt es ab.",
+  "acc.hd.blocker.license_o_pc": "eine Lizenz, oder hake «Auf meinem PC ausführen» an (dein Desktop-Paket deckt es ab)"
 }
